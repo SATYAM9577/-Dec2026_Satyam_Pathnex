@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 12
+
+## Today's Activities
+
+Completed the Day 12 practice on File Content, RDS Skeleton, Rolling Update, Backup. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Ensure File With Content: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — RDS Skeleton: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Rolling Update Strategy: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — Backup Directory: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Multi-branch: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Branch Specific Jobs: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised file content, rds skeleton, rolling update, backup through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 12](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week2/Day12.md)
+
+## Status
+
+Completed — Day 12

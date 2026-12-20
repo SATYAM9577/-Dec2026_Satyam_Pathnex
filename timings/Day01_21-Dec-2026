@@ -1,0 +1,12 @@
+## What I Learned Today
+
+Today's practice helped me understand the basic implementation of six important DevOps concepts:
+
+1. Ansible: Learned to automate server configuration and Nginx installation using Ansible Playbooks.
+2. Terraform: Practised creating AWS EC2 infrastructure using Infrastructure as Code (IaC).
+3. Kubernetes: Learned to create and configure an Nginx Pod using YAML manifests.
+4. Shell Scripting: Practised basic Bash scripting to display system information, including date and hostname.
+5. Jenkins: Learned how to checkout a Git repository and list files using a Jenkins pipeline.
+6. GitLab CI: Practised cloning a Git repository and executing commands through GitLab CI pipeline jobs.
+
+The main objective was to understand how these tools work individually and how they contribute to a complete DevOps workflow, from infrastructure provisioning and configuration management to source code integration and deployment automation.

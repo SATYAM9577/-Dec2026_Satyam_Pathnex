@@ -1,0 +1,27 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 20
+
+## Today's Activities
+
+Completed the Day 20 practice on DEBUG DAY. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Broken: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — Broken: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Broken: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Jenkins Pipeline — Using Credentials: Practised the task and reviewed how it fits into the DevOps workflow.
+5. GitLab CI — Using CI/CD Variables: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised debug day through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 20](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week3/Day20.md)
+
+## Status
+
+Completed — Day 20

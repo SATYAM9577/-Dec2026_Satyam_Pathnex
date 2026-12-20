@@ -1,0 +1,24 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 02
+
+## Today's Activities
+
+Practised six important DevOps tasks covering server automation, cloud infrastructure, Kubernetes deployments, Linux commands and CI/CD pipelines.
+
+1. Ansible: Practised installing Nginx and managing its service state using Ansible Playbooks.
+2. Terraform: Practised creating an AWS EC2 instance with the r5.2xlarge instance type and assigning tags for resource identification and management.
+3. Kubernetes: Learned to create a Deployment with two replicas using YAML manifests.
+4. Shell Scripting: Practised checking disk space and filesystem usage using the df -h command.
+5. Jenkins: Practised creating a Maven build pipeline with Checkout, Compile, Test and Package stages.
+6. GitLab CI: Practised implementing a Maven build workflow using separate Build, Test and Package stages.
+
+## Overall Learning
+
+Today's practice helped me understand service management in Ansible, resource tagging in Terraform, replica management in Kubernetes and disk monitoring in Linux. I also gained practical understanding of Maven build automation and CI/CD workflows using Jenkins and GitLab CI.
+
+## Status
+
+Completed — Day 02

@@ -1,0 +1,27 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 13
+
+## Today's Activities
+
+Completed the Day 13 practice on DEBUG DAY. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible (broken): Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform (broken): Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes (broken): Practised the task and reviewed how it fits into the DevOps workflow.
+4. Jenkins Pipeline — Matrix Build: Practised the task and reviewed how it fits into the DevOps workflow.
+5. GitLab CI — Matrix Jobs: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised debug day through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 13](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week2/Day13.md)
+
+## Status
+
+Completed — Day 13

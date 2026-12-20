@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 08
+
+## Today's Activities
+
+Completed the Day 08 practice on Variables, VPC, Probes, Loops. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Install Packages Using Variables: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — Create VPC + Subnet: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Add Liveness & Readiness Probes: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — Loop Through List: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Conditional Execution: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Conditional Jobs: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised variables, vpc, probes, loops through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 08](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week2/Day08.md)
+
+## Status
+
+Completed — Day 08

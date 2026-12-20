@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 11
+
+## Today's Activities
+
+Completed the Day 11 practice on Database, Outputs, Sidecars, Functions. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Install MariaDB: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — Output Public IP (r5.2xlarge): Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Sidecar Container: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — Function Example: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Email Notifications: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Notifications: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised database, outputs, sidecars, functions through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 11](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week2/Day11.md)
+
+## Status
+
+Completed — Day 11

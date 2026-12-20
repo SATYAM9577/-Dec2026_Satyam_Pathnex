@@ -1,0 +1,27 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 05
+
+## Today's Activities
+
+Completed the Day 05 practice on Handlers, User-Data, Resource Limits. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Handler to Restart Nginx: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — EC2 with User Data (c6a.12xlarge): Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Resource Limits: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Jenkins Pipeline — Use Environment Variables: Practised the task and reviewed how it fits into the DevOps workflow.
+5. GitLab CI — Use Environment Variables: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised handlers, user-data, resource limits through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 05](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week1/Day05.md)
+
+## Status
+
+Completed — Day 05

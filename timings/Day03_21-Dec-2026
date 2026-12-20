@@ -1,0 +1,24 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 03
+
+## Today's Activities
+
+Practised six important DevOps tasks covering user management, cloud security, Kubernetes environment variables, Linux file checking and NodeJS build automation.
+
+1. Ansible: Practised creating a Linux user with a specified username and Bash shell using Ansible Playbooks.
+2. Terraform: Practised creating an AWS Security Group with SSH access and attaching it to an EC2 instance.
+3. Kubernetes: Learned to configure environment variables inside a Pod using YAML manifests.
+4. Shell Scripting: Practised checking whether a file exists using conditional statements in Bash.
+5. Jenkins: Practised creating a NodeJS pipeline with Checkout, Install Dependencies, Run Tests and Build stages.
+6. GitLab CI: Practised implementing a NodeJS workflow using separate Install, Test and Build stages.
+
+## Overall Learning
+
+Today's practice helped me understand Linux user management, AWS security group configuration, environment variable management in Kubernetes and conditional statements in shell scripting. I also gained practical understanding of NodeJS application build automation and CI/CD workflows using Jenkins and GitLab CI.
+
+## Status
+
+Completed — Day 03
