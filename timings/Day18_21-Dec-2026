@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 18
+
+## Today's Activities
+
+Completed the Day 18 practice on Facts, Variables, Affinity, Log Archiving. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Use Ansible Facts: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — Variables, Outputs, tfvars: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Node Affinity: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — Archive Log Files: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Rollback on Failure: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Rollback Simulation: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised facts, variables, affinity, log archiving through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 18](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week3/Day18.md)
+
+## Status
+
+Completed — Day 18

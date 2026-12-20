@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 15
+
+## Today's Activities
+
+Completed the Day 15 practice on Java, S3 Bucket, CronJob, File Reader. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Install Java & Set JAVA_HOME: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — Create S3 Bucket: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — CronJob: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — Read File Line-by-Line: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Slack Notification: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Slack Notification: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised java, s3 bucket, cronjob, file reader through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 15](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week3/Day15.md)
+
+## Status
+
+Completed — Day 15

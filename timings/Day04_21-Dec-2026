@@ -1,0 +1,27 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 04
+
+## Today's Activities
+
+Completed the Day 04 practice on More Packages, Key Pair, Service. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Install Multiple Packages: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — EC2 with Key Pair (c6i.8xlarge): Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Create ClusterIP Service: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Jenkins Pipeline — Parallel Build & Test: Practised the task and reviewed how it fits into the DevOps workflow.
+5. GitLab CI — Parallel Jobs: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised more packages, key pair, service through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 04](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week1/Day04.md)
+
+## Status
+
+Completed — Day 04

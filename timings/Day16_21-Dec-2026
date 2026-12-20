@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 16
+
+## Today's Activities
+
+Completed the Day 16 practice on Ansible Roles, DynamoDB, StatefulSet, Service Check. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — Create Role Structure: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — DynamoDB Table: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — StatefulSet: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — Check Service Running: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Promote Artifacts: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Artifacts Promotion: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised ansible roles, dynamodb, statefulset, service check through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 16](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week3/Day16.md)
+
+## Status
+
+Completed — Day 16

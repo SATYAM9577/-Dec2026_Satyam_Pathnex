@@ -1,0 +1,28 @@
+# DAILY LEARNING & PRACTICE LOG
+
+Date: 21 December 2026
+
+Day: 10
+
+## Today's Activities
+
+Completed the Day 10 practice on Conditions, Route Table, Secret, Loops. The coding file contains the corresponding Pathnex examples for this day.
+
+1. Ansible — When Condition: Practised the task and reviewed how it fits into the DevOps workflow.
+2. Terraform — Route Table + Association: Practised the task and reviewed how it fits into the DevOps workflow.
+3. Kubernetes — Secret: Practised the task and reviewed how it fits into the DevOps workflow.
+4. Shell Script — For Loop 1–10: Practised the task and reviewed how it fits into the DevOps workflow.
+5. Jenkins Pipeline — Cache Maven Dependencies: Practised the task and reviewed how it fits into the DevOps workflow.
+6. GitLab CI — Cache Dependencies: Practised the task and reviewed how it fits into the DevOps workflow.
+
+## Overall Learning
+
+Practised conditions, route table, secret, loops through the day's Ansible, Terraform, Kubernetes, shell scripting, Jenkins and GitLab CI exercises. Reviewed the configuration structure, commands and pipeline stages shown in the examples, and how they support repeatable infrastructure and application delivery.
+
+## Source
+
+Pathnex DevOps Hands-On Practice L1 — [Day 10](https://github.com/pathnex/DevOps_Hands_On_Practice_L1/tree/main/week2/Day10.md)
+
+## Status
+
+Completed — Day 10
